@@ -2,6 +2,9 @@
 
 Solutions for Case Study #1 from the [8 Week SQL Challenge](https://8weeksqlchallenge.com/) by Danny Ma, written in MySQL v8 and tested on [DB Fiddle](https://www.db-fiddle.com/f/2rM8RAnq7h5LLDTzZiRWcd/11585#).
 
+<img width="1344" height="756" alt="banner" src="https://github.com/user-attachments/assets/d10c39e5-9114-4f46-affc-4f720f37425e" />
+
+
 ## Business Overview
 
 Danny opened a small restaurant selling three menu items: sushi, curry, and ramen. The goal of this case study is to analyze customer ordering behavior, visit frequency, spending patterns, loyalty program impact, and points accumulation from the restaurant's sample data.
@@ -37,3 +40,6 @@ All queries use three tables:
 
 * `dannys_diner_queries.sql`: Table definitions, sample data inserts, and SQL queries for the case study questions.
 * `README.md`: Project overview, schema notes, and summary of findings.
+
+
+
